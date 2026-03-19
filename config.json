@@ -1,0 +1,35 @@
+{
+  "workspace": "/home/vodka/codingame",
+  "bot_source": "src/hybridBot.cpp",
+  "referee_source": "src/referee.cpp",
+  "opponents": [
+    {"path": "src/mahjoubBot.cpp", "weight": 2.0},
+    {"path": "src/zlakhdarBot.cpp", "weight": 2.0},
+    {"path": "src/6-9Bot.cpp", "weight": 1.0}
+  ],
+  "params": [
+    {"name": "MAX_SEARCH_DEPTH", "kind": "int", "lo": 5, "hi": 14, "default": 10, "enabled": true},
+    {"name": "WEIGHT_SCORE", "kind": "float", "lo": 120.0, "hi": 1200.0, "default": 400.0, "enabled": true},
+    {"name": "WEIGHT_DISTANCE", "kind": "float", "lo": 1.0, "hi": 60.0, "default": 12.0, "enabled": true},
+    {"name": "WEIGHT_SAFETY", "kind": "float", "lo": 0.0, "hi": 120.0, "default": 20.0, "enabled": true},
+    {"name": "WEIGHT_FRAGILE", "kind": "float", "lo": 50.0, "hi": 1200.0, "default": 350.0, "enabled": true},
+    {"name": "WEIGHT_APPLE_CONTROL", "kind": "float", "lo": 0.0, "hi": 300.0, "default": 80.0, "enabled": true},
+    {"name": "WEIGHT_ENDGAME", "kind": "float", "lo": 1000.0, "hi": 20000.0, "default": 6000.0, "enabled": true},
+    {"name": "CLIMB_COST", "kind": "int", "lo": 1, "hi": 7, "default": 3, "enabled": true},
+    {"name": "NORMALIZE_DIVISOR", "kind": "float", "lo": 400.0, "hi": 8000.0, "default": 2800.0, "enabled": true},
+    {"name": "UCB_EXPLORATION", "kind": "float", "lo": 0.05, "hi": 2.0, "default": 0.5, "enabled": true}
+  ],
+  "artifacts_dir": "trainer_artifacts",
+  "ga": {
+    "population": 12,
+    "elite": 3,
+    "seeds_per_eval": 30,
+    "verify_seeds": 40,
+    "verify_rounds": 2,
+    "target_winrate": 0.75,
+    "min_wr_per_opponent": 0.0,
+    "target_cycles": 10,
+    "max_generations": 20,
+    "workers": 6
+  }
+}
