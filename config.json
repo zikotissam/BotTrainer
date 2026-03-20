@@ -3,7 +3,6 @@
   "bot_source": "src/hybridBot.cpp",
   "referee_source": "src/referee.cpp",
   "opponents": [
-    {"path": "src/mahjoubBot.cpp", "weight": 2.0},
     {"path": "src/zlakhdarBot.cpp", "weight": 2.0},
     {"path": "src/6-9Bot.cpp", "weight": 1.0}
   ],
