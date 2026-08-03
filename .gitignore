@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+dist/
+build/
+
+# Generated training artifacts
+trainer_artifacts/
+bins/
+cycles/
+
+# Compiled C++ bots / referee
+*.exe
+*.o
+*.out
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
